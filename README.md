@@ -77,6 +77,7 @@ To compile and execute any C++ solution file locally:
 | [0050-powx-n](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0069-sqrtx) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1840-maximum-building-height](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1840-maximum-building-height) |
 | [2235-add-two-integers](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/2235-add-two-integers) |
@@ -281,6 +282,7 @@ To compile and execute any C++ solution file locally:
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0050-powx-n) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 ## Segment Tree
 |  |
 | ------- |
@@ -295,6 +297,7 @@ To compile and execute any C++ solution file locally:
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0136-single-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Enumeration
 |  |
