@@ -133,6 +133,7 @@ To compile and execute any C++ solution file locally:
 | [0496-next-greater-element-i](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0496-next-greater-element-i) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0904-fruit-into-baskets](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0904-fruit-into-baskets) |
+| [1122-relative-sort-array](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1122-relative-sort-array) |
 | [1288-remove-covered-intervals](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1288-remove-covered-intervals) |
 | [1301-number-of-paths-with-max-score](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1301-number-of-paths-with-max-score) |
 | [1331-rank-transform-of-an-array](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1331-rank-transform-of-an-array) |
@@ -216,6 +217,7 @@ To compile and execute any C++ solution file locally:
 | [0169-majority-element](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0347-top-k-frequent-elements) |
+| [1122-relative-sort-array](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1122-relative-sort-array) |
 | [1288-remove-covered-intervals](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1833-maximum-ice-cream-bars](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1833-maximum-ice-cream-bars) |
@@ -246,6 +248,7 @@ To compile and execute any C++ solution file locally:
 | [0347-top-k-frequent-elements](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0904-fruit-into-baskets) |
+| [1122-relative-sort-array](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1122-relative-sort-array) |
 | [1189-maximum-number-of-balloons](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [1331-rank-transform-of-an-array](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -282,6 +285,7 @@ To compile and execute any C++ solution file locally:
 ## Counting Sort
 |  |
 | ------- |
+| [1122-relative-sort-array](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1122-relative-sort-array) |
 | [1833-maximum-ice-cream-bars](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1833-maximum-ice-cream-bars) |
 ## Recursion
 |  |
@@ -446,4 +450,12 @@ To compile and execute any C++ solution file locally:
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0496-next-greater-element-i) |
+## Quicksort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1122-relative-sort-array) |
+## Bubble Sort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
