@@ -131,6 +131,7 @@ To compile and execute any C++ solution file locally:
 | [0283-move-zeroes](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0496-next-greater-element-i) |
+| [0795-number-of-subarrays-with-bounded-maximum](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0904-fruit-into-baskets](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0904-fruit-into-baskets) |
 | [1288-remove-covered-intervals](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1288-remove-covered-intervals) |
 | [1301-number-of-paths-with-max-score](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1301-number-of-paths-with-max-score) |
@@ -183,6 +184,7 @@ To compile and execute any C++ solution file locally:
 | [0088-merge-sorted-array](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0283-move-zeroes) |
+| [0795-number-of-subarrays-with-bounded-maximum](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Divide and Conquer
