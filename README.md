@@ -120,6 +120,7 @@ To compile and execute any C++ solution file locally:
 | [0027-remove-element](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0088-merge-sorted-array) |
@@ -216,6 +217,7 @@ To compile and execute any C++ solution file locally:
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0015-3sum) |
+| [0056-merge-intervals](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0217-contains-duplicate) |
@@ -456,6 +458,7 @@ To compile and execute any C++ solution file locally:
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0056-merge-intervals) |
 | [1122-relative-sort-array](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1122-relative-sort-array) |
 ## Bubble Sort
 |  |
