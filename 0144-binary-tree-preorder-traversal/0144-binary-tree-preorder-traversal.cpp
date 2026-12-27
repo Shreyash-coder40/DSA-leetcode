@@ -11,15 +11,24 @@
  */
 class Solution {
 public:
-    void preorder(TreeNode* root , vector<int>& ans){
-        if (root == nullptr) return ;
-        ans.push_back(root->val);
-        preorder(root->left,ans);
-        preorder(root->right,ans);
-    }
     vector<int> preorderTraversal(TreeNode* root) {
+        
         vector<int> ans;
-        preorder(root,ans);
+
+        if (root ==  nullptr) return ans;
+        stack<TreeNode*> stk;
+        stk.push(root);
+
+        while (!stk.empty()){
+            int size= stk.size();
+            for (int i = 0 ; i<size ; i++){
+                TreeNode* node = stk.top();
+                stk.pop();
+                if (node->right != nullptr) stk.push(node->right);
+                if (node->left != nullptr) stk.push(node->left);
+                ans.push_back(node->val);
+            }
+        }
         return ans;
     }
 };
