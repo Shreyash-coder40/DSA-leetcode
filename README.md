@@ -77,6 +77,7 @@ To compile and execute any C++ solution file locally:
 | [0050-powx-n](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0069-sqrtx) |
+| [0672-bulb-switcher-ii](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1840-maximum-building-height](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1840-maximum-building-height) |
@@ -318,6 +319,7 @@ To compile and execute any C++ solution file locally:
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0136-single-number) |
+| [0672-bulb-switcher-ii](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Enumeration
@@ -330,6 +332,7 @@ To compile and execute any C++ solution file locally:
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0672-bulb-switcher-ii) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -383,6 +386,7 @@ To compile and execute any C++ solution file locally:
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0672-bulb-switcher-ii) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/2685-count-the-number-of-complete-components) |
 ## Trie
