@@ -73,6 +73,7 @@ To compile and execute any C++ solution file locally:
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0066-plus-one) |
@@ -305,6 +306,7 @@ To compile and execute any C++ solution file locally:
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0050-powx-n) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 ## Segment Tree
@@ -480,4 +482,8 @@ To compile and execute any C++ solution file locally:
 |  |
 | ------- |
 | [1122-relative-sort-array](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/1122-relative-sort-array) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Shreyash-coder40/DSA-leetcode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
